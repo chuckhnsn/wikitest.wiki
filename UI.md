@@ -1,3 +1,3 @@
 test
 
-![test](https://github.com/chuckhnsn/wikitest/issues/1#issue-508179481)
+![test](https://ibb.co/ynjZ75C)
