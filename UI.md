@@ -1,3 +1,3 @@
 test
 
-[[/wiki-images/app_ui_1.png|App UI 1]]
+![app ui 1](https://i.imgur.com/SD3OwTB.png)
